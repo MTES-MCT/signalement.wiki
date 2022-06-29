@@ -21,7 +21,9 @@ Le projet Histologe est porté par deux intrapreneurs aux profils complémentair
 - Un agent expert sur la thématique logement
 - Un agent spécialisé sur la gestion de solutions informatiques
 
-## Coaching
+## Autres personnes impliquées
+Un coach accompagne la SE dans son développement et l'équipe dans son organisation.
+Un attributaire (Scopyleft) accompagne les freelances sur l'aspect administratif et sujets liés.
 
 ## Gouvernance
 - MTE
