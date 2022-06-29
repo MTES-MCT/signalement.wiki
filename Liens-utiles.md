@@ -1,5 +1,6 @@
 Prod
 
 Staging
+Partenaires
 
 Comptes
