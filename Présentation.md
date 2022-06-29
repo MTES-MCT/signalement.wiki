@@ -33,6 +33,7 @@ A travers cette documentation, de nombreux acronymes sont utilisés. Voici leur 
 | MTE | Ministère de la transition écologique |
 | DGALN | Direction générale de l’Aménagement, du Logement et de la Nature |
 | DHUP | Direction de l’Habitat, de l’Urbanisme et des Paysages |
+| SE | Start-up d'Etat |
 | PDLHI | Pôle départemental de lutte contre l'habitat indigne |
 | DDT(M) | Direction départementale des Territoires (et de la Mer) |
 | CNAF | Caisse Nationale des Allocations familiales |
