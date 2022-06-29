@@ -12,6 +12,7 @@
 ### 🖥 Plateforme
 * [FO](/Histologe/signalement/wiki/FO)
 * [BO](/Histologe/signalement/wiki/BO)
+* [Signalement](/Histologe/signalement/wiki/Signalement)
 * [Liens utiles](/Histologe/signalement/wiki/Liens-utiles)
 
 ### ⚙️ Technique
