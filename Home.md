@@ -19,7 +19,7 @@
 * [Cartographie](/Histologe/signalement/wiki/Cartographie)
 * [DPE](/Histologe/signalement/wiki/DPE)
 * [Sendinblue](/Histologe/signalement/wiki/Sendinblue)
-* [SISH](/Histologe/signalement/wiki/DPE)
+* [SISH](/Histologe/signalement/wiki/SISH)
 * [ORTHI](/Histologe/signalement/wiki/ORTHI)
 * [Numéro d'invariant](/Histologe/signalement/wiki/Invariant)
 * [Liste bailleurs](/Histologe/signalement/wiki/Liste-bailleurs)
