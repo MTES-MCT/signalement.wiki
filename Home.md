@@ -10,8 +10,10 @@
 * [Outils](/Histologe/signalement/wiki/Outils)
 
 ### 🖥 Plateforme
-* [Formulaire](/Histologe/signalement/wiki/Formulaire)
 * [Principes](/Histologe/signalement/wiki/Principes)
+* [Langage commun](/Histologe/signalement/wiki/Langage-commun)
+* [Roles et actions](/Histologe/signalement/wiki/Roles-et-actions)
+* [Formulaire](/Histologe/signalement/wiki/Formulaire)
 * [Signalement](/Histologe/signalement/wiki/Signalement)
 * [Notifications](/Histologe/signalement/wiki/Notifications)
 * [Liens utiles](/Histologe/signalement/wiki/Liens-utiles)
