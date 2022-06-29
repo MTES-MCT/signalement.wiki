@@ -8,9 +8,10 @@
 * [Outils](/Histologe/signalement/wiki/Outils)
 
 ## 🖥 Plateforme
-* [FO](/Histologe/signalement/wiki/FO)
-* [BO](/Histologe/signalement/wiki/BO)
+* [Formulaire](/Histologe/signalement/wiki/Formulaire)
+* [Principes](/Histologe/signalement/wiki/Principes)
 * [Signalement](/Histologe/signalement/wiki/Signalement)
+* [Notifications](/Histologe/signalement/wiki/Notifications)
 * [Liens utiles](/Histologe/signalement/wiki/Liens-utiles)
 
 ## ⚙️ Technique
