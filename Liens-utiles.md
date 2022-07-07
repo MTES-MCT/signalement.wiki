@@ -1,6 +1,0 @@
-Prod
-
-Staging
-Partenaires
-
-Comptes
