@@ -1,3 +1,0 @@
-Criticité
-
-Statuts
